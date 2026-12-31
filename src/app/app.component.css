@@ -10,24 +10,15 @@
 .site-header {
   display: flex;
   align-items: center;
-  gap: .8rem;
+  justify-content: center;
   padding-block: 1.5rem;
   border-bottom: 1px solid #f4f0e72b;
-  font-size: .85rem;
-  font-weight: 800;
-  letter-spacing: .16em;
-  text-transform: uppercase;
 }
 
 .brand-mark {
-  display: grid;
-  width: 2rem;
-  aspect-ratio: 1;
-  place-items: center;
-  background: #f6bd53;
-  color: #171815;
-  font-size: 1.15rem;
-  letter-spacing: 0;
+  display: block;
+  width: auto;
+  height: 4rem;
 }
 
 .landing {
