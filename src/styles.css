@@ -1,14 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=DM+Sans:wght@400;800&family=IBM+Plex+Mono:wght@500&display=swap');
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  
- 
-  }
+  box-sizing: border-box;
+}
+
+body, h1, p, figure {
+  margin: 0;
+}
+
+body {
+  background: #171815;
+  font-family: 'DM Sans', sans-serif;
+}
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-

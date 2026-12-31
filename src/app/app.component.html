@@ -1,17 +1,16 @@
-<!-- app.component.html -->
+<header class="site-header">
+  <span class="brand-mark" aria-hidden="true">B</span>
+  <span>Boss Gents</span>
+</header>
 
-<div class="min-h-screen flex flex-col overflow-hidden">
-  <header class="w-full">
-    <app-navbar></app-navbar>
-  </header>
-
-  <main>
-    <app-hero> ></app-hero>
-    <app-carousal></app-carousal>
-    <app-location></app-location>
-  </main>
-
-  <footer class="w-full">
-    <app-footer></app-footer>
-  </footer>
-</div>
+<main class="landing">
+  <section class="announcement" aria-labelledby="launch-heading">
+    <p class="status">This page is under development</p>
+    <h1 id="launch-heading">Launching <em>soon.</em></h1>
+    <p class="description">We’re building the new Boss Gents website. Check back soon.</p>
+  </section>
+  <figure class="scene">
+    <img src="assets/image/construction.webp" alt="Miniature construction workers in yellow hard hats building a steel frame">
+  </figure>
+</main>
+<div class="construction-stripe" aria-hidden="true"></div>
