@@ -7,23 +7,19 @@
   color: #f4f0e7;
 }
 
-.site-header {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding-block: 1.5rem;
-  border-bottom: 1px solid #f4f0e72b;
-}
-
 .brand-mark {
   display: block;
+  grid-column: 1 / -1;
+  justify-self: center;
   width: auto;
-  height: 4rem;
+  height: clamp(4rem, 8vw, 6rem);
+  margin-bottom: 1rem;
 }
 
 .landing {
   display: grid;
   flex: 1;
+  align-content: center;
   grid-template-columns: .85fr 1.15fr;
   align-items: center;
   gap: 1rem;
@@ -153,8 +149,7 @@ h1 em {
 
 @media (max-width: 760px) {
   .landing {
-    grid-template-columns: 1fr;
-    align-content: center;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0;
     padding-block: 3rem 1rem;
   }
