@@ -80,6 +80,10 @@ h1 em {
   line-height: 1.6;
 }
 
+.scene {
+  position: relative;
+}
+
 .scene img {
   display: block;
   width: 100%;
@@ -87,6 +91,67 @@ h1 em {
   aspect-ratio: 1;
   object-fit: contain;
   mask-image: radial-gradient(ellipse closest-side, #000 76%, transparent 100%);
+}
+
+.worker-motion {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.worker {
+  position: absolute;
+  inset: 0;
+  background: url('/assets/image/construction.webp') center / 100% 100% no-repeat;
+  mask-image: radial-gradient(
+    ellipse var(--width) var(--height) at var(--position),
+    #000 50%, transparent 100%
+  );
+  transform-origin: var(--position);
+  animation: worker-movement var(--duration) var(--delay) ease-in-out infinite;
+}
+
+.worker-top {
+  --position: 28% 17%;
+  --width: 10%;
+  --height: 11%;
+  --duration: 2.2s;
+  --delay: 0s;
+  --tilt: 3deg;
+}
+
+.worker-left {
+  --position: 27% 63%;
+  --width: 12%;
+  --height: 10%;
+  --duration: 1.4s;
+  --delay: -.3s;
+  --tilt: -4deg;
+}
+
+.worker-right {
+  --position: 71% 65%;
+  --width: 12%;
+  --height: 10%;
+  --duration: 1.9s;
+  --delay: -.8s;
+  --tilt: 4deg;
+}
+
+@keyframes worker-movement {
+  0%, 100% {
+    transform: none;
+  }
+
+  45% {
+    transform: translateY(.65%) rotate(var(--tilt));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .worker-motion {
+    display: none;
+  }
 }
 
 .construction-stripe {
