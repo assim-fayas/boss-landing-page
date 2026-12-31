@@ -12,6 +12,6 @@ describe('AppComponent', () => {
     const page = fixture.nativeElement as HTMLElement;
     expect(page.querySelector('h1')?.textContent).toContain('Launching soon.');
     expect(page.querySelector('.status')?.textContent).toBe('This page is under development');
-    expect(page.querySelector('img')?.getAttribute('src')).toBe('assets/image/construction.webp');
+    expect(page.querySelector('.scene img')?.getAttribute('src')).toBe('assets/image/construction.webp');
   });
 });
